@@ -1,13 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Godrej Smart Conservation</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            color:white;
+            text-align:center;
+        }
+
+        .navbar{
+            background:#16a34a;
+            padding:20px;
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .hero{
+            padding:80px 20px;
+        }
+
+        .hero h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:20px;
+            color:#d1d5db;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            background:#22c55e;
+            color:white;
+            padding:12px 25px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:18px;
+        }
+
+        .features{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            padding:50px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            color:black;
+            width:250px;
+            padding:20px;
+            border-radius:12px;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        footer{
+            background:#111827;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        Godrej Smart Conservation
+    </div>
+
+    <section class="hero">
+        <h1>Save Nature, Save Future 🌍</h1>
+        <p>Smart solutions for water conservation, energy saving and sustainable living.</p>
+        <button class="btn">Explore Now</button>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h2>💧 Water Saving</h2>
+            <p>Track and reduce water consumption efficiently.</p>
+        </div>
+
+        <div class="card">
+            <h2>⚡ Energy Monitoring</h2>
+            <p>Optimize electricity usage with smart analytics.</p>
+        </div>
+
+        <div class="card">
+            <h2>🌱 Green Living</h2>
+            <p>Promote sustainability with eco-friendly practices.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Godrej Smart Conservation | Sustainable Future</p>
+    </footer>
+
+</body>
 </html>
